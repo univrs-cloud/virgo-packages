@@ -1,3 +1,11 @@
+virgo-ui (2.23.60) stable; urgency=low
+
+  Fixes
+  * center site name and count badge in the sites table group header
+  * match the forecast degree sign to the reference, show 0 instead of -0 and drop the doubled minus
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 01:47:36 +0200
+
 virgo-ui (2.23.59) stable; urgency=low
 
   Fixes
