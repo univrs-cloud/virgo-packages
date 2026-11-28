@@ -1,3 +1,13 @@
+virgo-api (2.23.40) stable; urgency=low
+
+  Fixes
+  * download new images when recreating an app and say when the latest setup could not be downloaded
+
+  Other
+  * merge Nextcloud updates and accounts into one state
+
+ -- univrs <voyager@univrs.cloud>  Sat, 28 Nov 2026 18:40:16 +0200
+
 virgo-api (2.23.39) stable; urgency=low
 
   Features
