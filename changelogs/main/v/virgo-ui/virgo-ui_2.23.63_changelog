@@ -1,3 +1,10 @@
+virgo-ui (2.23.63) stable; urgency=low
+
+  Fixes
+  * pass the current node title to the node picker on the system update screen
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 07:54:11 +0200
+
 virgo-ui (2.23.62) stable; urgency=low
 
   Fixes
