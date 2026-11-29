@@ -1,3 +1,10 @@
+virgo-api (2.23.42) stable; urgency=low
+
+  Fixes
+  * remove wetty at install without waiting on the job queue
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 15:16:22 +0200
+
 virgo-api (2.23.41) stable; urgency=low
 
   Features

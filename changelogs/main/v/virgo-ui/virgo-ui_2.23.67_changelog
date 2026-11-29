@@ -1,3 +1,10 @@
+virgo-ui (2.23.67) stable; urgency=low
+
+  Features
+  * show the Terminal tile on the node only to admins with shell access
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 15:16:26 +0200
+
 virgo-ui (2.23.66) stable; urgency=low
 
   Features
