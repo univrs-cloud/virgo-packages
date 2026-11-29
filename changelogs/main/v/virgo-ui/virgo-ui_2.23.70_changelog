@@ -1,3 +1,10 @@
+virgo-ui (2.23.70) stable; urgency=low
+
+  Features
+  * show the settings that can't be changed, locked, when editing an app
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 21:58:12 +0200
+
 virgo-ui (2.23.69) stable; urgency=low
 
   Features
