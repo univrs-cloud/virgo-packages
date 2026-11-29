@@ -1,3 +1,10 @@
+virgo-ui (2.23.68) stable; urgency=low
+
+  Features
+  * open the node terminal in a bottom drawer with Ctrl+` and give the menu drawer its own class
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 15:52:25 +0200
+
 virgo-ui (2.23.67) stable; urgency=low
 
   Features
