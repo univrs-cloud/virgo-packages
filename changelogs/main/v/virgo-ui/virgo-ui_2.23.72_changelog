@@ -1,3 +1,10 @@
+virgo-ui (2.23.72) stable; urgency=low
+
+  Fixes
+  * make read-only fields look like disabled ones in both color modes
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 22:31:13 +0200
+
 virgo-ui (2.23.71) stable; urgency=low
 
   Fixes
