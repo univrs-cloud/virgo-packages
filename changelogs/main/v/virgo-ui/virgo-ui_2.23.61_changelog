@@ -1,3 +1,10 @@
+virgo-ui (2.23.61) stable; urgency=low
+
+  Fixes
+  * drop position relative from sortable headers so the header line matches in the Mac app
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 07:26:02 +0200
+
 virgo-ui (2.23.60) stable; urgency=low
 
   Fixes
