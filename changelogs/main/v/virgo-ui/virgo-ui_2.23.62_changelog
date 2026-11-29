@@ -1,3 +1,10 @@
+virgo-ui (2.23.62) stable; urgency=low
+
+  Fixes
+  * give the account button the body text color so it is not blue in the Mac app
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 07:40:39 +0200
+
 virgo-ui (2.23.61) stable; urgency=low
 
   Fixes
