@@ -1,3 +1,10 @@
+virgo-ui (2.23.66) stable; urgency=low
+
+  Features
+  * open a node terminal in a window from the Terminal tile and drop wetty from setup
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 14:57:27 +0200
+
 virgo-ui (2.23.65) stable; urgency=low
 
   Other

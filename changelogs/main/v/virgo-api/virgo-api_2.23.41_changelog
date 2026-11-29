@@ -1,3 +1,10 @@
+virgo-api (2.23.41) stable; urgency=low
+
+  Features
+  * open a node terminal through the API and replace wetty, removing it on update
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 15:01:27 +0200
+
 virgo-api (2.23.40) stable; urgency=low
 
   Fixes
