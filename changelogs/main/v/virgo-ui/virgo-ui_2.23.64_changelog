@@ -1,3 +1,10 @@
+virgo-ui (2.23.64) stable; urgency=low
+
+  Fixes
+  * draw the panel shadow without a negative z-index or fixed position so the Mac app stops compositing the whole page
+
+ -- univrs <voyager@univrs.cloud>  Sun, 29 Nov 2026 08:15:10 +0200
+
 virgo-ui (2.23.63) stable; urgency=low
 
   Fixes
