@@ -1,3 +1,10 @@
+virgo-ui (2.23.75) stable; urgency=low
+
+  Features
+  * show line count, time span and lines per minute, filter by errors, warnings and info, and load earlier service lines when scrolling to the top
+
+ -- univrs <voyager@univrs.cloud>  Mon, 30 Nov 2026 19:36:04 +0200
+
 virgo-ui (2.23.74) stable; urgency=low
 
   Features

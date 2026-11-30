@@ -1,3 +1,10 @@
+virgo-api (2.23.48) stable; urgency=low
+
+  Features
+  * load the 200 service log lines before the oldest one shown, and move port conflict helpers out of the docker plugins
+
+ -- univrs <voyager@univrs.cloud>  Mon, 30 Nov 2026 19:36:04 +0200
+
 virgo-api (2.23.47) stable; urgency=low
 
   Features
