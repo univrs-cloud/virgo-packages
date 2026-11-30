@@ -1,3 +1,10 @@
+virgo-api (2.23.49) stable; urgency=low
+
+  Features
+  * list and unblock the IPs CrowdSec blocks
+
+ -- univrs <voyager@univrs.cloud>  Mon, 30 Nov 2026 20:45:54 +0200
+
 virgo-api (2.23.48) stable; urgency=low
 
   Features
