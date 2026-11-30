@@ -1,3 +1,23 @@
+virgo-ui (2.23.74) stable; urgency=low
+
+  Features
+  * show where each service's web address forwards to, joined to its badge
+  * show where a proxied shortcut forwards to and drop the proxied badge
+  * turn proxied shortcuts on and off from a Status switch, greyed out on the Dashboard when off
+  * mark addresses that need signing in with a key and space the app links apart
+  * turn folders and backup disks on and off from a State switch in the list and details, greyed out on the Dashboard when off
+
+  Fixes
+  * close the terminal and keep it from opening while the node updates
+
+  Other
+  * mark service and protection status with a dot on the icon's top right
+  * color the private access key indigo instead of status green
+  * show authorized users only in the details, not in the folders and time capsule lists
+  * name the shortcuts switch column State and give State the same width on apps, folders, time capsule and shortcuts
+
+ -- univrs <voyager@univrs.cloud>  Mon, 30 Nov 2026 16:12:12 +0200
+
 virgo-ui (2.23.73) stable; urgency=low
 
   Fixes

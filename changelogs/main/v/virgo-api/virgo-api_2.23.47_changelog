@@ -1,3 +1,11 @@
+virgo-api (2.23.47) stable; urgency=low
+
+  Features
+  * turn a proxied shortcut on and off by renaming its Traefik file, keeping its settings
+  * turn folders and backup disks on and off, disconnecting whoever has them open
+
+ -- univrs <voyager@univrs.cloud>  Mon, 30 Nov 2026 16:12:24 +0200
+
 virgo-api (2.23.46) stable; urgency=low
 
   Features
