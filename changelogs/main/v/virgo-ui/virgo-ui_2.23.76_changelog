@@ -1,3 +1,10 @@
+virgo-ui (2.23.76) stable; urgency=low
+
+  Features
+  * show the Apps update badge when Nextcloud has app updates
+
+ -- univrs <voyager@univrs.cloud>  Mon, 30 Nov 2026 19:50:28 +0200
+
 virgo-ui (2.23.75) stable; urgency=low
 
   Features
