@@ -1,3 +1,13 @@
+virgo-ui (2.23.79) stable; urgency=low
+
+  Features
+  * show a charging plug icon while the UPS battery charges
+
+  Other
+  * update lucide-static to 1.85.0 and marked to 18.4.0
+
+ -- univrs <voyager@univrs.cloud>  Wed, 2 Dec 2026 00:35:51 +0200
+
 virgo-ui (2.23.78) stable; urgency=low
 
   Features

@@ -1,3 +1,10 @@
+virgo-api (2.23.50) stable; urgency=low
+
+  Other
+  * update node-datachannel to 0.33.7 and systeminformation to 5.33.31
+
+ -- univrs <voyager@univrs.cloud>  Wed, 2 Dec 2026 00:35:56 +0200
+
 virgo-api (2.23.49) stable; urgency=low
 
   Features
