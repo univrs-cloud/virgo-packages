@@ -1,3 +1,11 @@
+virgo-api (2.23.51) stable; urgency=low
+
+  Features
+  * save users with their passwords to users.json on the pool
+  * split virgo.db into virgo.db for apps and node.db for node settings
+
+ -- univrs <voyager@univrs.cloud>  Thu, 3 Dec 2026 17:50:58 +0200
+
 virgo-api (2.23.50) stable; urgency=low
 
   Other
