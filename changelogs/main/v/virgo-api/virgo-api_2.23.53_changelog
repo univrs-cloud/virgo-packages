@@ -1,3 +1,11 @@
+virgo-api (2.23.53) stable; urgency=low
+
+  Features
+  * skip snapshots of replicated datasets on nodes without the virtual IP
+  * send the snapshot rules from the virtual IP holder to adopted nodes
+
+ -- univrs <voyager@univrs.cloud>  Thu, 3 Dec 2026 23:10:39 +0200
+
 virgo-api (2.23.52) stable; urgency=low
 
   Features

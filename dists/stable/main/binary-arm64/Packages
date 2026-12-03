@@ -1,13 +1,13 @@
 Package: virgo-api
-Version: 2.23.52
+Version: 2.23.53
 Architecture: arm64
 Maintainer: univrs
 Depends: apt-show-versions,smartmontools,nvme-cli,jq,msmtp-mta,bsd-mailx,redis-server,iputils-arping,network-manager,avahi-daemon,avahi-utils,zip,mbuffer,pv,python3
-Filename: ./dists/stable/main/binary-arm64/virgo-api_2.23.52_arm64.deb
-Size: 25206308
-MD5sum: d0a8caa0d9116fc5db9d1a857842f053
-SHA1: d67d33c77f4bfe2e68cd2e1b6f6ca5df5169a101
-SHA256: 35a478bf26a6ccb6706d632ace31e6f914e1d9d55eba2acdbfd4698f37a27665
+Filename: ./dists/stable/main/binary-arm64/virgo-api_2.23.53_arm64.deb
+Size: 25208496
+MD5sum: 3ad6c0e2296a650762caa695d354abe0
+SHA1: 2e20ac78eaf072ef6c7246aa94b285b637a91af2
+SHA256: 9cf1fc4d3736bfc3e3ec4e769ac61d056425b12c9f85cc755d11d28412cfef45
 Section: base
 Priority: optional
 Description: virgoOS API
