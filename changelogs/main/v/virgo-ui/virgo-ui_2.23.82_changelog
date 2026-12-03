@@ -1,3 +1,10 @@
+virgo-ui (2.23.82) stable; urgency=low
+
+  Features
+  * hide cluster-wide actions on nodes that don't hold the virtual IP
+
+ -- univrs <voyager@univrs.cloud>  Thu, 3 Dec 2026 20:03:07 +0200
+
 virgo-ui (2.23.81) stable; urgency=low
 
   Features
