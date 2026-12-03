@@ -1,3 +1,13 @@
+virgo-api (2.23.52) stable; urgency=low
+
+  Features
+  * limit the replication login to the commands syncoid needs
+
+  Fixes
+  * allow the replication user to release snapshot holds
+
+ -- univrs <voyager@univrs.cloud>  Thu, 3 Dec 2026 22:01:15 +0200
+
 virgo-api (2.23.51) stable; urgency=low
 
   Features
