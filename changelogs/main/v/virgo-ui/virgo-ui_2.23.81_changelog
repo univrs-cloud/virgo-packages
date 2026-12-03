@@ -1,3 +1,15 @@
+virgo-ui (2.23.81) stable; urgency=low
+
+  Features
+  * filter blocked IPs by service and show each IP once with all its services
+
+  Other
+  * show the traffic and zoom controls in the page title once the map loads
+  * lay out page title actions in the title row instead of positioning them
+  * keep the App center header as tall as other dialog headers
+
+ -- univrs <voyager@univrs.cloud>  Thu, 3 Dec 2026 10:58:10 +0200
+
 virgo-ui (2.23.80) stable; urgency=low
 
   Fixes
