@@ -1,3 +1,10 @@
+virgo-api (2.23.61) stable; urgency=low
+
+  Features
+  * run apt autoclean daily
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 15:25:25 +0200
+
 virgo-api (2.23.60) stable; urgency=low
 
   Other
