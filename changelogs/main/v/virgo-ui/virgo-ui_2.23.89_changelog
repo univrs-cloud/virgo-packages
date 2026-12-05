@@ -1,3 +1,10 @@
+virgo-ui (2.23.89) stable; urgency=low
+
+  Features
+  * allow reordering apps on nodes without the virtual IP
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 15:41:57 +0200
+
 virgo-ui (2.23.88) stable; urgency=low
 
   Other
