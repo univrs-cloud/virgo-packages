@@ -1,3 +1,17 @@
+virgo-ui (2.23.88) stable; urgency=low
+
+  Other
+  * update packages and move to the cssnano 10 options
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 15:17:35 +0200
+
+virgo-ui (2.23.87) stable; urgency=low
+
+  Fixes
+  * hide the new custom app button on phones
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 14:59:05 +0200
+
 virgo-ui (2.23.86) stable; urgency=low
 
   Fixes
