@@ -1,3 +1,17 @@
+virgo-api (2.23.57) stable; urgency=low
+
+  Features
+  * refuse adoption while the node is in setup
+  * restore users from the pool after import on the virtual IP holder
+  * snapshot settings and roll back for backup disks
+  * pair external backup nodes with every cluster node
+  * serve smb shares only on the virtual ip
+
+  Fixes
+  * let fleet users update names and emails without changing roles
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 04:49:45 +0200
+
 virgo-api (2.23.56) stable; urgency=low
 
   Features

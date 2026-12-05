@@ -1,3 +1,21 @@
+virgo-ui (2.23.84) stable; urgency=low
+
+  Features
+  * disable adopting a node that is still in setup
+  * add protection and recovery tabs to backup disks
+  * show the external backup node box only on the virtual IP holder
+
+  Fixes
+  * open dropdowns above the terminal
+
+  Other
+  * show the snapshot state as a dot on the protection tab icon
+  * rename renderCustomCreateLink to renderCustomCreateButton
+  * name the shown detail tab activeTab in every module
+  * use u-button for module primary actions
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 04:49:49 +0200
+
 virgo-ui (2.23.83) stable; urgency=low
 
   Other
