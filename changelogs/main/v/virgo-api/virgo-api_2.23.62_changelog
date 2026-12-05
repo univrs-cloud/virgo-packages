@@ -1,3 +1,10 @@
+virgo-api (2.23.62) stable; urgency=low
+
+  Fixes
+  * wait for bond0 to carry traffic before starting at boot
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 18:20:08 +0200
+
 virgo-api (2.23.61) stable; urgency=low
 
   Features
