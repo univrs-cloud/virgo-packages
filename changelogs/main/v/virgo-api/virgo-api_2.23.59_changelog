@@ -1,3 +1,15 @@
+virgo-api (2.23.59) stable; urgency=low
+
+  Other
+  * share the pool layout, owner and nextcloud constants
+  * rename the shortcut rules util to shortcuts.js and move assertSubdomainFree into it
+  * share envLine and templateDetails on the docker module
+  * share isFleetZone from the certificate util
+  * open every database through one shared helper
+  * share the snapshot path checks between download, browse and restore
+
+ -- univrs <voyager@univrs.cloud>  Sat, 5 Dec 2026 14:54:43 +0200
+
 virgo-api (2.23.58) stable; urgency=low
 
   Features
