@@ -1,3 +1,10 @@
+virgo-api (2.23.65) stable; urgency=low
+
+  Features
+  * list the certificates Traefik holds
+
+ -- univrs <voyager@univrs.cloud>  Sun, 6 Dec 2026 16:38:00 +0200
+
 virgo-api (2.23.64) stable; urgency=low
 
   Fixes
