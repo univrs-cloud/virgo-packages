@@ -13,14 +13,14 @@ Priority: optional
 Description: virgoOS API
 
 Package: virgo-ui
-Version: 2.23.95
+Version: 2.23.96
 Architecture: arm64
 Maintainer: univrs
-Filename: ./dists/stable/main/binary-arm64/virgo-ui_2.23.95_arm64.deb
-Size: 15536280
-MD5sum: e3432a69c557088171ef0996489432f6
-SHA1: bbeec9db6492de15624e36fddee3952dc535a991
-SHA256: 974cfce890a945a9f8205132415a020fdafbb3fe82bc49864e94d43c355b5421
+Filename: ./dists/stable/main/binary-arm64/virgo-ui_2.23.96_arm64.deb
+Size: 15536980
+MD5sum: 03969de3bbc8194422073b0447a1cdfd
+SHA1: 01e89040a5857d43f5eed1a09c7a2b2a6b8ee26c
+SHA256: 6965d09084d04b04afc238b95b631d7fa9ca7862b4368533d817061efc20fb76
 Section: base
 Priority: optional
 Description: virgoOS UI
