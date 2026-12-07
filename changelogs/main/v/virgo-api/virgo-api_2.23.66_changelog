@@ -1,3 +1,12 @@
+virgo-api (2.23.66) stable; urgency=low
+
+  Features
+  * remove unused certificates
+  * add attack details to blocked IPs
+  * add two-factor authentication with recovery codes
+
+ -- univrs <voyager@univrs.cloud>  Mon, 7 Dec 2026 14:37:13 +0200
+
 virgo-api (2.23.65) stable; urgency=low
 
   Features

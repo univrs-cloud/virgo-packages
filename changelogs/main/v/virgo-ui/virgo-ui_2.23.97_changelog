@@ -1,3 +1,10 @@
+virgo-ui (2.23.97) stable; urgency=low
+
+  Features
+  * add two-factor authentication with recovery codes
+
+ -- univrs <voyager@univrs.cloud>  Mon, 7 Dec 2026 14:37:18 +0200
+
 virgo-ui (2.23.96) stable; urgency=low
 
   Features
