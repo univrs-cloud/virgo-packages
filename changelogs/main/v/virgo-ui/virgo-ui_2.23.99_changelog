@@ -1,3 +1,13 @@
+virgo-ui (2.23.99) stable; urgency=low
+
+  Features
+  * show Windows, Apple and Linux logos for network addresses
+
+  Other
+  * update packages
+
+ -- univrs <voyager@univrs.cloud>  Wed, 9 Dec 2026 13:43:05 +0200
+
 virgo-ui (2.23.98) stable; urgency=low
 
   Features
