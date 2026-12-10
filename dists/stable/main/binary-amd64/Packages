@@ -1,41 +1,41 @@
 Package: virgo-api
-Version: 2.23.69
+Version: 2.23.70
 Architecture: amd64
 Maintainer: univrs
 Depends: apt-show-versions,smartmontools,nvme-cli,jq,msmtp-mta,bsd-mailx,redis-server,iputils-arping,network-manager,avahi-daemon,avahi-utils,zip,mbuffer,pv,python3
-Filename: ./dists/stable/main/binary-amd64/virgo-api_2.23.69_amd64.deb
-Size: 25217570
-MD5sum: eda8270b9be53cb9752396d6afd85d76
-SHA1: c97d240708d87c0b94769be754699cfaf9b32dd9
-SHA256: 0d1bf50414772c19f68baa3113b07243696cfd07f17bcc4d5f019b75b4e9556c
+Filename: ./dists/stable/main/binary-amd64/virgo-api_2.23.70_amd64.deb
+Size: 25217018
+MD5sum: 8a5e5cec9d94d9c364d3e90a955feafb
+SHA1: 8e9b3d375033157b737c79a84b92c6634475ce25
+SHA256: 0555d54c560f18f41bdb1ae4358a2198d7feb2881464f1d865e7497a26bd3405
 Section: base
 Priority: optional
 Description: virgoOS API
 
 Package: virgo-ui
-Version: 2.23.99
+Version: 2.23.100
 Architecture: amd64
 Maintainer: univrs
-Filename: ./dists/stable/main/binary-amd64/virgo-ui_2.23.99_amd64.deb
-Size: 15552744
-MD5sum: 9e6c915983d071df9d947a3b4f663731
-SHA1: e933d0f64f3c0a9e804e786a7c122b642983942b
-SHA256: 40652ae55fb936ede24672448930662747d7324bddeb31e3304d9624f436fb4e
+Filename: ./dists/stable/main/binary-amd64/virgo-ui_2.23.100_amd64.deb
+Size: 15553864
+MD5sum: 95cd0ea285259c4e3193985daac67c0a
+SHA1: 1ecfd94a75b4d0e383d919d2541d0c84dc23ecf8
+SHA256: e8862e395098194ff6e55d6cf4d260a78414da94dec42c3080006929a356f1d8
 Section: base
 Priority: optional
 Description: virgoOS UI
 
 Package: virgo-ups
-Version: 2.2.0
+Version: 2.2.1
 Architecture: amd64
 Maintainer: Mihai Balint <balint.mihai@gmail.com>
-Installed-Size: 91
-Depends: python3-smbus, python3-gpiozero, nut-client, nut-server
-Filename: ./dists/stable/main/binary-amd64/virgo-ups_2.2.0_amd64.deb
-Size: 18550
-MD5sum: 93f32d1f73a0d338386dfb3566128ca5
-SHA1: 0c1e525be8075e1676d035c0d0cf34b1a10273f9
-SHA256: 0dbed254a340c2ab83346cebf07be9c6cd716e4e1bce0e800b15d295eb5be5b9
+Installed-Size: 97
+Depends: python3-smbus2, python3-gpiozero, nut-client, nut-server
+Filename: ./dists/stable/main/binary-amd64/virgo-ups_2.2.1_amd64.deb
+Size: 20184
+MD5sum: 4b1426d05865a7b0097a0cd0b17d1bdf
+SHA1: d2bdf17678f81ba7f6e40e2f9cb8ef627f5b5c33
+SHA256: 6d50cb381409fbd53e8a215bd3733ccffb696d52cf9d926e9648266fc73d27e2
 Section: utils
 Priority: extra
 Description: UPS monitoring and automatic power-off services package
