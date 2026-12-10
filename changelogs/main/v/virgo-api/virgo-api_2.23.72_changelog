@@ -1,3 +1,10 @@
+virgo-api (2.23.72) stable; urgency=low
+
+  Features
+  * look up names of local devices
+
+ -- univrs <voyager@univrs.cloud>  Thu, 10 Dec 2026 11:51:37 +0200
+
 virgo-api (2.23.71) stable; urgency=low
 
   Features
