@@ -1,3 +1,14 @@
+virgo-api (2.24.0) stable; urgency=low
+
+ -- univrs <voyager@univrs.cloud>  Sat, 12 Dec 2026 02:51:56 +0200
+
+virgo-api (2.23.73) stable; urgency=low
+
+  Fixes
+  * ignore image rebuilds with unchanged content in update check
+
+ -- univrs <voyager@univrs.cloud>  Sat, 12 Dec 2026 02:50:56 +0200
+
 virgo-api (2.23.72) stable; urgency=low
 
   Features
