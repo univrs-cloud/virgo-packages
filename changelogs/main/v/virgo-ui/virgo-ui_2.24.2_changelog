@@ -1,3 +1,14 @@
+virgo-ui (2.24.2) stable; urgency=low
+
+  Features
+  * show renewal errors on certificates
+
+  Other
+  * use sample data and remove rules that don't belong in the guide
+  * update dependencies
+
+ -- univrs <voyager@univrs.cloud>  Tue, 15 Dec 2026 16:06:33 +0200
+
 virgo-ui (2.24.1) stable; urgency=low
 
   Other
