@@ -1,3 +1,10 @@
+virgo-ui (2.24.10) stable; urgency=low
+
+  Features
+  * hide activity of replicated apps and shares on nodes without the virtual IP
+
+ -- univrs <voyager@univrs.cloud>  Thu, 17 Dec 2026 02:46:10 +0200
+
 virgo-ui (2.24.9) stable; urgency=low
 
   Features
