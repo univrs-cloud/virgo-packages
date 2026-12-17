@@ -1,3 +1,10 @@
+virgo-api (2.24.10) stable; urgency=low
+
+  Features
+  * tell replicas how their replication stands
+
+ -- univrs <voyager@univrs.cloud>  Thu, 17 Dec 2026 09:29:08 +0200
+
 virgo-api (2.24.9) stable; urgency=low
 
   Fixes
