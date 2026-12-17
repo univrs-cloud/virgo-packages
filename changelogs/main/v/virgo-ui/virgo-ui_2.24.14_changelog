@@ -1,3 +1,10 @@
+virgo-ui (2.24.14) stable; urgency=low
+
+  Features
+  * show replication problems on node cards
+
+ -- univrs <voyager@univrs.cloud>  Fri, 18 Dec 2026 01:18:52 +0200
+
 virgo-ui (2.24.13) stable; urgency=low
 
   Fixes
