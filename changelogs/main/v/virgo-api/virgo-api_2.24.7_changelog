@@ -1,3 +1,10 @@
+virgo-api (2.24.7) stable; urgency=low
+
+  Features
+  * switch over with a final replication before handing over the virtual IP
+
+ -- univrs <voyager@univrs.cloud>  Thu, 17 Dec 2026 02:00:24 +0200
+
 virgo-api (2.24.6) stable; urgency=low
 
   Fixes
