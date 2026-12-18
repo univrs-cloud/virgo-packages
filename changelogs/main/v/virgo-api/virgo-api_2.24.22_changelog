@@ -1,3 +1,10 @@
+virgo-api (2.24.22) stable; urgency=low
+
+  Fixes
+  * keep only the newest app update snapshot on replicas
+
+ -- univrs <voyager@univrs.cloud>  Fri, 18 Dec 2026 20:45:25 +0200
+
 virgo-api (2.24.21) stable; urgency=low
 
   Fixes
