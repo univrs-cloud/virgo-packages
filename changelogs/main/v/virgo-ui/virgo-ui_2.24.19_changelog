@@ -1,3 +1,10 @@
+virgo-ui (2.24.19) stable; urgency=low
+
+  Fixes
+  * pause live streams only when leaving their page, not when the browser tab is hidden
+
+ -- univrs <voyager@univrs.cloud>  Fri, 18 Dec 2026 18:41:31 +0200
+
 virgo-ui (2.24.18) stable; urgency=low
 
   Fixes
