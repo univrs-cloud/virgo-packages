@@ -1,3 +1,10 @@
+virgo-api (2.24.19) stable; urgency=low
+
+  Fixes
+  * skip the backup access check when the node list is unchanged
+
+ -- univrs <voyager@univrs.cloud>  Fri, 18 Dec 2026 17:11:27 +0200
+
 virgo-api (2.24.18) stable; urgency=low
 
   Features
