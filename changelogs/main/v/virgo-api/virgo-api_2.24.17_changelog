@@ -1,3 +1,13 @@
+virgo-api (2.24.17) stable; urgency=low
+
+  Fixes
+  * keep the snapshot check job until its progress is recorded
+
+  Other
+  * update bullmq, systeminformation and bufferutil
+
+ -- univrs <voyager@univrs.cloud>  Fri, 18 Dec 2026 16:04:03 +0200
+
 virgo-api (2.24.16) stable; urgency=low
 
   Fixes
