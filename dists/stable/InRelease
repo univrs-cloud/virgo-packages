@@ -1,0 +1,44 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: univrs
+Label: univrs
+Suite: stable
+Codename: stable
+Architectures: arm64 amd64
+Components: main
+Changelogs: https://packages.univrs.cloud/changelogs/@CHANGEPATH@_changelog
+Date: Thu, 24 Dec 2026 17:20:46 +0000
+MD5Sum:
+ 8ed4cf113039a2a02f29bfb85734c080              218 Release
+ 4dd70089a78520d75a0aa3a4ef9af1a5             1613 main/binary-amd64/Packages
+ 6975eae89a94fd9ff2b3035daee17eeb             1613 main/binary-arm64/Packages
+SHA1:
+ c1a8946a311c375c055307d1131f9c47c503bd57              218 Release
+ ccfdf42160b45dbccf32de71883b208bc301d7e6             1613 main/binary-amd64/Packages
+ 85576d1f9db91a466991abd35738f08d88b32961             1613 main/binary-arm64/Packages
+SHA256:
+ 00aec1698891238a9329a7a40082470cff79e10818a9c686991aea1806ece8de              218 Release
+ 2b913efeaf73ca5a8cd06c2622192e61164f42cd33e20e5091667dbe56066ed6             1613 main/binary-amd64/Packages
+ fef82ae70318b450f476097042814c41123a892ed88ead373cf9e0f2b7a8127a             1613 main/binary-arm64/Packages
+SHA512:
+ 8009150c366ed7a21c0a5060f8590ac7b4de2e054f1515e6a5e6109205b05861c2c39ada06f6e0c295eabade02ba867e25404a9888321b2cf296ee13c46e6edf              218 Release
+ 486dd89631a1d430f582cbffd3547d25317e9237ba803a63a456adbb999797c18a74ddb9b17f8a8ed617d5607df2a7e9567d3f743c58b7427106253dac7e0b2b             1613 main/binary-amd64/Packages
+ ce254cac6bea56be77bc950393e6309c673474590a7ea811861b6fea4e2b0a3afe3a8fdc03289f9494770247c850caaab711167dfe1ecf4bd4393fafa0a74bfa             1613 main/binary-arm64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iQJJBAEBCgAzFiEEXWRj79bzqGkQ8aPWotAq3InS0XMFAmstVG4VHHZveWFnZXJA
+dW5pdnJzLmNsb3VkAAoJEKLQKtyJ0tFzu0gP/AjmZTXTgTwFUxSPtenoXHXhhvCn
++cO2Tg8JSJTR8vNNFrIGR/AXbpR/llaxaQi0Rg5diVhRt7JYnXxT1HtwDjrmjZo2
+Oq6SnoynJmG5/B7pNAGauREINZGIKQQCy3yrFP7urJ6+J4aQxJYIw0+RWjw8xni2
+QiMxydBFfRKfC2BSydDeZ59F8QAaA8UqULBRF3ooWUJ0jzQddm0E8LxpvxLpspyU
+PaLRpCIDXgLV3VCMGwDMMLqUfYq9nqs4+l/ooUjP5VJmnDPJxtJjcD77Qc1WB7x+
+8mvnn/pumO2u+vd03p+bUSboCT6hgcQIs7ZCwv4XEbShAqoNVgkK0Bp8Mr8DuTbK
+H7fsDVCI0lO/mwzufN8tTGJYf/+MGivkrR3wo4mgjdceBPMeYiap739nSy9MJY8X
+yBi+uBy/lJdgeTyhuJgmdDi20KVLvDXjfpygN2ChOr5aiwBAeq5YCOtaiI7iLdpw
+CxuLje5xJiXbsaUQ1/H6QWDEbT1uVNEwZHWOjLh7tR03FLtEu3sLvuE1UXktwVso
+YFpZMsvUvjPZ2gaN+DQqOt/rpxElzhNquD3+W+/QGNSTW83hjmL7pw7AQLGvGncR
+sVUUmmldq6jInzyoJGlPYhYQr9A+N4AUpaGsstSYwGfhcte4y6vuQtQc6HKijmhJ
+Y5s4Zh6uMKW92Cwh
+=ATGv
+-----END PGP SIGNATURE-----

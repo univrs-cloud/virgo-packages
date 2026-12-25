@@ -1,0 +1,43 @@
+Package: virgo-api
+Version: 2.24.40
+Architecture: amd64
+Maintainer: univrs
+Depends: python3,redis-server,zfsutils-linux,sanoid,mbuffer,pv,smartmontools,nvme-cli,samba,network-manager,iputils-arping,iptables,conntrack,fail2ban,avahi-daemon,avahi-utils,openssh-client,msmtp-mta,bsd-mailx,apt-show-versions,jq,zip
+Filename: ./dists/stable/main/binary-amd64/virgo-api_2.24.40_amd64.deb
+Size: 25387370
+MD5sum: dafd2056b3c570e1f7be59213644508b
+SHA1: 5fd0ec807f06fcc8b7e88a84c5e56403161898f4
+SHA256: a64ea582cb30f456eb9fba14751afe94e4c29a234f9b1ecfd3f7881059f8791c
+Section: base
+Priority: optional
+Description: virgoOS API
+
+Package: virgo-ui
+Version: 2.24.39
+Architecture: amd64
+Maintainer: univrs
+Filename: ./dists/stable/main/binary-amd64/virgo-ui_2.24.39_amd64.deb
+Size: 15303124
+MD5sum: 20a0b958acdca6e7081e4778e4ea5102
+SHA1: 77be8c2b2b1df1380ae49a0b568f58ec69d5dcb9
+SHA256: 979a5d4bd8313caa6630a34d4d3ca8448386e394da78bfa49d9dfd1ea9f0f744
+Section: base
+Priority: optional
+Description: virgoOS UI
+
+Package: virgo-ups
+Version: 2.2.1
+Architecture: amd64
+Maintainer: Mihai Balint <balint.mihai@gmail.com>
+Installed-Size: 97
+Depends: python3-smbus2, python3-gpiozero, nut-client, nut-server
+Filename: ./dists/stable/main/binary-amd64/virgo-ups_2.2.1_amd64.deb
+Size: 20184
+MD5sum: 4b1426d05865a7b0097a0cd0b17d1bdf
+SHA1: d2bdf17678f81ba7f6e40e2f9cb8ef627f5b5c33
+SHA256: 6d50cb381409fbd53e8a215bd3733ccffb696d52cf9d926e9648266fc73d27e2
+Section: utils
+Priority: extra
+Description: UPS monitoring and automatic power-off services package
+ Ensures that UPS monitoring and automatic power-off service is installed and running
+
