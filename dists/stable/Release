@@ -5,20 +5,20 @@ Codename: stable
 Architectures: arm64 amd64
 Components: main
 Changelogs: https://packages.univrs.cloud/changelogs/@CHANGEPATH@_changelog
-Date: Mon, 28 Dec 2026 12:13:26 +0000
+Date: Mon, 28 Dec 2026 17:32:16 +0000
 MD5Sum:
- 56b6c2a293691cf988115b8f90d408f8              218 Release
- 22d68640b153efa15b11ffeb8a2a38dd             1613 main/binary-amd64/Packages
- 7f815f19a26668d54ae626c5768d30d7             1613 main/binary-arm64/Packages
+ dc72d64709ea880c6e9131de838a94b6              218 Release
+ 2b91c05bbffe98501b6f2634a038fad3             1613 main/binary-amd64/Packages
+ ff1326c29aa65060b18474071f4a4aeb             1613 main/binary-arm64/Packages
 SHA1:
- 0bf891305267674ef1686bbf88fe986d8d86e662              218 Release
- 5f2924eb06ed20ed3cc9203001f87d61f245b8e8             1613 main/binary-amd64/Packages
- 2fd7391d8bdb24c8ed633367c2bba297c8038b1c             1613 main/binary-arm64/Packages
+ 454d69235229afe2f243f2f0ffdc58410c98dff1              218 Release
+ 6db610f17da05b606a26ff0a358bbbba7d4e4fd0             1613 main/binary-amd64/Packages
+ 002bba5a7509165efbea6e29667945b34d15af33             1613 main/binary-arm64/Packages
 SHA256:
- a87592f03f963f8874c3d6eaba7c0b6ad04b77141b55e585c088fe8d7c36b198              218 Release
- 6b5fcf714cf528bbe9f998a746e1e8cac8afc030007ee6348ce2b3c52c32ea77             1613 main/binary-amd64/Packages
- 26e7fd5a38ab46f098ef12d172a168162f1dc6903921c31916a84de19bee3fe5             1613 main/binary-arm64/Packages
+ cf304d39c2e52b4512387fd22c5ed290d82c5fb416f0c1c2c7ff8f698cdd7393              218 Release
+ 0fd0b29d0488bb608ac7795c68579a50c2a4febce33cdc9411d2e2ca9a425ed8             1613 main/binary-amd64/Packages
+ 9f29dbd005e2cee4d48740055b56afa8c13819a394e6a8bb39c0468b27256d55             1613 main/binary-arm64/Packages
 SHA512:
- e84f8bdc1352db23134f595497dfeedd918dac4c3974b01acbbf14b3a0ece0940a1dcf1d0f5d43134253a05c2207c83dacf0e954671bf2e5b19b84e2770e94a9              218 Release
- f58c13565404005b0347c350fe0663b06e5fe92fd44a4bf264e91d831196508c75dbde0c0c0540b614b0fe2def4138cda42c0dcca88dec104e9ad1865fc4b86a             1613 main/binary-amd64/Packages
- 4dfe80664ab8b79583bab7b2c90e25250bc304a8de7a72d6c061f5e8843044d80446ecbf4b347b987eefc3874494c83d7a3fa4c614ca8a2d5f37d585add9a481             1613 main/binary-arm64/Packages
+ 63419e4cdbcecbfc0631a30f827ed1afa4c7f69e5ca003b20f932f00d7ab7c9194caa97aac94aed61084c110bf16590335ee7e981958700e9fe0ec2c679d9dbc              218 Release
+ 505d464de6981d272c5a1ee83997307c526538bdf22344242d52cd0dee7adf73fdcaf3b48ab17b54d96c2be4768fe5b2fbbe06e71646ae030e3d0e78623d3ccf             1613 main/binary-amd64/Packages
+ dcb01c756525a0f130a54f92f0f72448ae81601d3b2d2cd6915a5cfa64f5f2a6689c9d6dc92f12e33b1f6fe69507a343a8ad87c3d6c511236568715e75b0dfd0             1613 main/binary-arm64/Packages
