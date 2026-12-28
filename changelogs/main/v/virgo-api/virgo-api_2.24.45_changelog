@@ -1,3 +1,10 @@
+virgo-api (2.24.45) stable; urgency=low
+
+  Fixes
+  * keep the gap under the header in mail apps that drop padding
+
+ -- univrs <voyager@univrs.cloud>  Mon, 28 Dec 2026 19:39:41 +0200
+
 virgo-api (2.24.44) stable; urgency=low
 
   Features
