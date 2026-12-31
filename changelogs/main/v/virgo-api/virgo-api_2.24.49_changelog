@@ -1,3 +1,10 @@
+virgo-api (2.24.49) stable; urgency=low
+
+  Features
+  * let custom apps mount any path on the node
+
+ -- univrs <voyager@univrs.cloud>  Thu, 31 Dec 2026 13:03:14 +0200
+
 virgo-api (2.24.48) stable; urgency=low
 
   Features

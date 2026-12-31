@@ -1,3 +1,10 @@
+virgo-ui (2.24.47) stable; urgency=low
+
+  Features
+  * let custom apps mount any path on the node
+
+ -- univrs <voyager@univrs.cloud>  Thu, 31 Dec 2026 13:03:17 +0200
+
 virgo-ui (2.24.46) stable; urgency=low
 
   Features
