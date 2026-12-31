@@ -1,3 +1,11 @@
+virgo-ui (2.24.46) stable; urgency=low
+
+  Features
+  * show only the icon when a node has no UPS
+  * show what is replicated on a replication target
+
+ -- univrs <voyager@univrs.cloud>  Thu, 31 Dec 2026 12:32:51 +0200
+
 virgo-ui (2.24.45) stable; urgency=low
 
   Features

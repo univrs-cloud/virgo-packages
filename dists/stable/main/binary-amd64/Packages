@@ -1,26 +1,26 @@
 Package: virgo-api
-Version: 2.24.47
+Version: 2.24.48
 Architecture: amd64
 Maintainer: univrs
 Depends: python3,redis-server,zfsutils-linux,sanoid,mbuffer,pv,smartmontools,nvme-cli,samba,network-manager,iputils-arping,iptables,conntrack,fail2ban,avahi-daemon,avahi-utils,openssh-client,msmtp-mta,bsd-mailx,apt-show-versions,jq,zip
-Filename: ./dists/stable/main/binary-amd64/virgo-api_2.24.47_amd64.deb
-Size: 25517892
-MD5sum: d186310eb4c75802c11c21033fbe834c
-SHA1: 5e666d21dadef60126d17cc8b7edaaefe69ee173
-SHA256: 30acc222f8b014aec9371cfe213a4ba067b7cd0c1d402e255df0de25f90c92b9
+Filename: ./dists/stable/main/binary-amd64/virgo-api_2.24.48_amd64.deb
+Size: 25517870
+MD5sum: 621fac571f114a29e3b833394458780b
+SHA1: 6aac593f178f96c08c0d73b5569f1965084a0ae2
+SHA256: 092b84acfd8e9659ad65fe7f1c4c58453b897d13b582ae6348b81d557f0e24a6
 Section: base
 Priority: optional
 Description: virgoOS API
 
 Package: virgo-ui
-Version: 2.24.45
+Version: 2.24.46
 Architecture: amd64
 Maintainer: univrs
-Filename: ./dists/stable/main/binary-amd64/virgo-ui_2.24.45_amd64.deb
-Size: 15394616
-MD5sum: 8c9d983dfd1168f5f4c2d2b24ac10cc5
-SHA1: 4c8ff172873576cac43d27f941b2e1ce6ccf62cb
-SHA256: a09400c91fa3933bea3963e3456749eb5a61a39f8f3840919a8554a9ce923d6c
+Filename: ./dists/stable/main/binary-amd64/virgo-ui_2.24.46_amd64.deb
+Size: 15393600
+MD5sum: 2e38af5361002daac745d350ac480926
+SHA1: d1b1ddeebdb37878aa5b9a2925acb4e0b6aedc49
+SHA256: 81b91daf6655c316b275d42954af3c8ab2cfc5008389089548d06c98573c938c
 Section: base
 Priority: optional
 Description: virgoOS UI
